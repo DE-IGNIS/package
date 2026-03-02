@@ -1,0 +1,23 @@
+{
+  "name": "first-package",
+  "version": "1.0.1",
+  "description": "Learning to upload a npm package",
+  "keywords": [
+    "FIRST"
+  ],
+  "homepage": "https://github.com/DE-IGNIS/package#readme",
+  "bugs": {
+    "url": "https://github.com/DE-IGNIS/package/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DE-IGNIS/package.git"
+  },
+  "license": "ISC",
+  "author": "Darsyn",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
