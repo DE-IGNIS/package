@@ -1,6 +1,6 @@
 {
-  "name": "first-package",
-  "version": "1.0.2",
+  "name": "@matrixmind/first-package",
+  "version": "1.0.0",
   "description": "Learning to upload a npm package",
   "keywords": [
     "FIRST"
